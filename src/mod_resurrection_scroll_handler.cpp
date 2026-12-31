@@ -3,6 +3,7 @@
  */
 
 #include "Chat.h"
+#include "DatabaseEnv.h"
 #include "GameTime.h"
 #include "ScriptMgr.h"
 #include "Player.h"
